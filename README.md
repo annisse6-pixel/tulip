@@ -1,13 +1,7 @@
 # Tulip — for u aul
 
-Versi tulip dari glowing lilies: pigmen huruf pink berpendar, tulisan "for u aul".
+Kode utama: `tulip_bouquet.py` (tulisan bawah "for u aul").
+`index.html` versi web-nya, animasi tertanam di file itu sendiri, pas HP dan PC.
 
-## Online (GitHub Pages)
-`index.html` — animasi jalan langsung di browser, pas layar HP dan PC.
-
-## Di komputer (Windows)
-```
-pip install pygame pillow
-python glowing_tulips.py
-```
-atau klik dua kali `JALANKAN-TULIP.bat`.
+Jalankan di Windows: klik dua kali `JALANKAN-TULIP.bat`
+(butuh `pip install pygame numpy`).

@@ -1,4 +1,4 @@
 @echo off
 cd /d "D:\flow tulip"
-python glowing_tulips.py
+python tulip_bouquet.py --scale 0.5
 pause
