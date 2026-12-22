@@ -74,13 +74,11 @@ while jalan:
         k = 1 - (1 - k) ** 3
         napas = 0.88 + 0.12 * math.sin(t * 1.4 + p["ty"] / 90)
         warna = tuple(int(c * napas) for c in p["warna"])
-        x = p["sx"] + (p["tx"] - p["sx"]) * k + math.sin(t * 1.6 + p["goyang"]) * 1.6 * k
-        y = p["sy"] + (p["ty"] - p["sy"]) * k
+        angin = math.sin(t * 1.1 + p["ty"] / 130) * 5 * k
+        x = p["sx"] + (p["tx"] - p["sx"]) * k + angin + math.sin(t * 2.0 + p["goyang"]) * 2.2 * k
+        y = p["sy"] + (p["ty"] - p["sy"]) * k + math.cos(t * 1.4 + p["goyang"]) * 2.0 * k
         layar.blit(glyph(warna, p["huruf"]), (x, y))
-    if t > 5.2:
-        permukaan = pygame.image.fromstring(gambar.tobytes(), gambar.size, "RGB")
-        permukaan.set_alpha(min(255, int((t - 5.2) / 1.8 * 255)))
-        layar.blit(permukaan, (ox, oy))
+    # hurufnya terus bergerak: bergoyang tertiup angin + berpendar bernapas
     for kx, ky, f in kilau:
         a = math.sin(t * 2.4 + f)
         if a > 0.55:
